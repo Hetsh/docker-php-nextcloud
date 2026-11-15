@@ -1,9 +1,9 @@
-FROM hetsh/php85-fpm:8.5.12-3
-ARG LAST_UPGRADE="2026-11-08T07:42:09+01:00"
+FROM hetsh/php85-fpm:8.5.12-4
+ARG LAST_UPGRADE="2026-11-15T06:29:52+01:00"
 RUN echo "https://dl-cdn.alpinelinux.org/alpine/edge/testing/" >> /etc/apk/repositories && \
 	apk upgrade --no-cache && \
 	apk add --no-cache \
-		imagemagick-svg=7.1.2.35-r0 \
+		imagemagick-svg=7.1.2.35-r1 \
 		php85-bcmath=8.5.12-r1 \
 		php85-bz2=8.5.12-r1 \
 		php85-ctype=8.5.12-r1 \
