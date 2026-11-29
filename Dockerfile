@@ -1,5 +1,5 @@
-FROM hetsh/php85-fpm:8.5.13-1
-ARG LAST_UPGRADE="2026-11-22T08:34:07+01:00"
+FROM hetsh/php85-fpm:8.5.13-2
+ARG LAST_UPGRADE="2026-11-29T09:24:35+01:00"
 RUN echo "https://dl-cdn.alpinelinux.org/alpine/edge/testing/" >> /etc/apk/repositories && \
 	apk upgrade --no-cache && \
 	apk add --no-cache \
